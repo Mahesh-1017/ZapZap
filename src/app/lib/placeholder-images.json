@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "prod1",
+      "description": "Sleek Neon Headphones",
+      "imageUrl": "https://picsum.photos/seed/zap1/600/600",
+      "imageHint": "neon headphones"
+    },
+    {
+      "id": "prod2",
+      "description": "Futuristic Wristwatch",
+      "imageUrl": "https://picsum.photos/seed/zap2/600/600",
+      "imageHint": "digital watch"
+    },
+    {
+      "id": "prod3",
+      "description": "Cybernetic Keyboard",
+      "imageUrl": "https://picsum.photos/seed/zap3/600/600",
+      "imageHint": "backlit keyboard"
+    },
+    {
+      "id": "prod4",
+      "description": "Minimalist Smart Speaker",
+      "imageUrl": "https://picsum.photos/seed/zap4/600/600",
+      "imageHint": "modern speaker"
+    },
+    {
+      "id": "prod5",
+      "description": "Hyper-Speed Router",
+      "imageUrl": "https://picsum.photos/seed/zap5/600/600",
+      "imageHint": "tech router"
+    },
+    {
+      "id": "prod6",
+      "description": "Ambient Desk Lamp",
+      "imageUrl": "https://picsum.photos/seed/zap6/600/600",
+      "imageHint": "neon lamp"
+    }
+  ]
+}
